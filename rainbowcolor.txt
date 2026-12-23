@@ -1,0 +1,8 @@
+red is the first color
+<<<<<<< HEAD
+green is the 4th color
+=======
+orange is the second color
+
+
+>>>>>>> main
